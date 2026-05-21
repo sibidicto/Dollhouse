@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dollhouse Interactive Floor Plan</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/brand/dego-render-logo-cropped.png" alt="DEGO RENDER" />
+        <div>
+          <span>Oakline Residence</span>
+          <small>Made by DEGO RENDER</small>
+        </div>
+      </div>
+
+      <nav class="floor-switch" aria-label="Floor selector">
+        <button class="floor-tab is-active" type="button" data-floor="first">Floor 01</button>
+        <button class="floor-tab" type="button" data-floor="second">Floor 02</button>
+      </nav>
+    </header>
+
+    <main class="experience">
+      <section class="plan-zone" aria-label="Interactive floor plan">
+        <div class="plan-meta">
+          <span id="planTitle">First floor</span>
+          <span id="planArea">89 sqm</span>
+        </div>
+
+        <div class="floor-plan is-active" data-floor-panel="first">
+          <img class="plan-image" src="assets/plans/reference-floor-01.png" alt="First floor plan" />
+          <svg class="plan-svg" viewBox="0 0 1100 760" role="img" aria-label="First floor plan">
+            <defs>
+              <pattern id="hatch-a" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="10" />
+              </pattern>
+            </defs>
+            <path class="slab" d="M95 120h760v95h145v415H830v70H95z" />
+            <path class="room-shade warm" d="M122 148h322v250H122z" />
+            <path class="room-shade pale" d="M472 148h214v250H472z" />
+            <path class="room-shade cool" d="M715 148h254v178H715z" />
+            <path class="room-shade green" d="M715 354h254v246H715z" />
+            <path class="room-shade neutral" d="M122 430h258v238H122z" />
+            <path class="room-shade service" d="M410 430h276v238H410z" />
+
+            <path class="wall exterior" d="M95 120h760v95h145v415H830v70H95z" />
+            <path class="wall" d="M444 120v580M686 120v580M95 398h591M686 326h314M686 600h314M380 398v302M530 430v270M830 600v100" />
+            <path class="opening" d="M444 242v82M686 214v74M686 452v72M530 430h86M830 600h82" />
+
+            <g class="furniture sofa">
+              <rect x="166" y="250" width="142" height="66" rx="10" />
+              <rect x="164" y="204" width="92" height="34" rx="16" />
+              <rect x="320" y="252" width="70" height="64" rx="9" />
+              <ellipse cx="286" cy="338" rx="46" ry="24" />
+            </g>
+            <g class="furniture kitchen">
+              <rect x="744" y="172" width="172" height="38" rx="6" />
+              <rect x="742" y="240" width="118" height="56" rx="8" />
+              <circle cx="910" cy="268" r="18" />
+              <circle cx="948" cy="268" r="18" />
+            </g>
+            <g class="furniture dining">
+              <rect x="514" y="218" width="110" height="58" rx="12" />
+              <circle cx="492" cy="246" r="16" />
+              <circle cx="646" cy="246" r="16" />
+              <circle cx="552" cy="302" r="15" />
+              <circle cx="592" cy="302" r="15" />
+            </g>
+            <g class="furniture terrace">
+              <rect x="762" y="416" width="132" height="58" rx="12" />
+              <rect x="902" y="408" width="42" height="130" rx="17" />
+              <circle cx="812" cy="544" r="31" />
+              <circle cx="902" cy="560" r="24" />
+            </g>
+            <g class="furniture utility">
+              <rect x="170" y="496" width="118" height="36" rx="7" />
+              <rect x="172" y="568" width="142" height="32" rx="8" />
+              <path d="M555 654h78m-78-22h78m-78-22h78m-78-22h78m-78-22h78" />
+            </g>
+          </svg>
+
+          <button class="hotspot is-active" type="button" style="left: 55%; top: 61%" data-room="studio" aria-label="Open living and kitchen studio render"></button>
+          <button class="hotspot" type="button" style="left: 29%; top: 18%" data-room="wc" aria-label="Open guest WC render"></button>
+        </div>
+
+        <div class="floor-plan" data-floor-panel="second">
+          <img class="plan-image" src="assets/plans/reference-floor-02.png" alt="Second floor plan" />
+          <svg class="plan-svg" viewBox="0 0 1100 760" role="img" aria-label="Second floor plan">
+            <path class="slab" d="M95 120h760v95h145v415H830v70H95z" />
+            <path class="room-shade warm" d="M122 148h322v262H122z" />
+            <path class="room-shade cool" d="M472 148h214v262H472z" />
+            <path class="room-shade green" d="M715 148h254v178H715z" />
+            <path class="room-shade pale" d="M715 354h254v246H715z" />
+            <path class="room-shade service" d="M122 442h322v226H122z" />
+            <path class="room-shade neutral" d="M472 442h214v226H472z" />
+
+            <path class="wall exterior" d="M95 120h760v95h145v415H830v70H95z" />
+            <path class="wall" d="M444 120v580M686 120v580M95 410h591M686 326h314M686 600h314M830 600v100M540 442v258" />
+            <path class="opening" d="M444 258v84M686 220v72M686 458v74M540 442h92" />
+
+            <g class="furniture bed">
+              <rect x="162" y="210" width="162" height="126" rx="13" />
+              <rect x="164" y="210" width="158" height="34" rx="8" />
+              <rect x="344" y="226" width="46" height="46" rx="8" />
+              <rect x="344" y="294" width="46" height="46" rx="8" />
+            </g>
+            <g class="furniture bath">
+              <rect x="500" y="202" width="76" height="158" rx="24" />
+              <rect x="592" y="212" width="72" height="44" rx="8" />
+              <rect x="594" y="304" width="70" height="78" rx="10" />
+            </g>
+            <g class="furniture office">
+              <rect x="746" y="184" width="144" height="38" rx="7" />
+              <rect x="754" y="250" width="92" height="44" rx="8" />
+              <rect x="914" y="200" width="34" height="112" rx="10" />
+            </g>
+            <g class="furniture kids">
+              <rect x="766" y="414" width="126" height="116" rx="12" />
+              <rect x="910" y="430" width="34" height="84" rx="8" />
+            </g>
+            <g class="furniture utility">
+              <rect x="170" y="502" width="70" height="44" rx="9" />
+              <rect x="260" y="502" width="70" height="44" rx="9" />
+              <rect x="170" y="584" width="178" height="30" rx="8" />
+              <path d="M590 654h78m-78-22h78m-78-22h78m-78-22h78m-78-22h78" />
+            </g>
+          </svg>
+
+          <button class="hotspot" type="button" style="left: 32%; top: 62%" data-room="bedroom" aria-label="Open master bedroom render"></button>
+          <button class="hotspot" type="button" style="left: 62%; top: 64%" data-room="kids" aria-label="Open kids room render"></button>
+          <button class="hotspot" type="button" style="left: 51%; top: 15%" data-room="balcony" aria-label="Open balcony view render"></button>
+        </div>
+      </section>
+
+      <aside class="render-panel" aria-label="Selected render">
+        <img id="previewImage" src="assets/renders/studio-living-kitchen.png" alt="Living / kitchen studio" />
+        <div class="render-caption">
+          <span id="previewFloor">Floor 01</span>
+          <strong id="previewTitle">Living / kitchen studio</strong>
+        </div>
+      </aside>
+    </main>
+
+    <div class="modal" id="roomModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-backdrop" type="button" data-close aria-label="Close render"></button>
+      <div class="modal-dialog">
+        <button class="close-btn" type="button" data-close aria-label="Close">×</button>
+        <img id="modalImage" src="assets/renders/studio-living-kitchen.png" alt="" />
+        <div class="modal-copy">
+          <span id="modalFloor">Floor 01</span>
+          <h2 id="modalTitle">Living / kitchen studio</h2>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
